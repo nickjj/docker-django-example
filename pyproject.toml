@@ -9,9 +9,9 @@ dependencies = [
   "celery==5.7.0",
   "django-debug-toolbar==9.0.0",
   "gunicorn==27.0.1",
-  "psycopg==3.3.10",
-  "redis==8.2.0",
-  "ruff==0.17.7",
+  "psycopg==3.3.11",
+  "redis==8.2.1",
+  "ruff==0.17.8",
   "setuptools==84.2.1",
   "whitenoise==6.12.0",
 ]
